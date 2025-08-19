@@ -1,0 +1,7 @@
+test/
+*.log
+*.ts
+src/
+example.js
+example.ts
+README.md
